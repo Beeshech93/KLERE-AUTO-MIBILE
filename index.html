@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KLERE AUTO MOBILE | Réservation de service</title>
+    <meta
+      name="description"
+      content="KLERE AUTO MOBILE propose un service de lavage de voiture mobile et des services automobiles professionnels à domicile."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <a href="#top" class="brand">
+          <span class="brand-mark">K</span>
+          <span class="brand-text">
+            <strong>KLERE</strong>
+            <span>AUTO MOBILE</span>
+          </span>
+        </a>
+        <div class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#reservation">Réserver</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <div class="container hero-content" id="top">
+        <div>
+          <p class="eyebrow">Service automobile à domicile</p>
+          <h1>Réservez votre horaire en quelques minutes</h1>
+          <p class="hero-text">
+            Lavage de voiture mobile, diagnostic professionnel, changement d'huile de frein,
+            vérification des rotors, remplacement des plaquettes, vérification des chocs et plus.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#reservation">Réserver maintenant</a>
+            <a class="btn btn-secondary" href="tel:+15069220363">Appeler</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <h2>Pourquoi choisir KLERE AUTO MOBILE ?</h2>
+          <ul>
+            <li>Service mobile à domicile</li>
+            <li>Technicien professionnel</li>
+            <li>Rapport rapide et fiable</li>
+            <li>Service pratique et flexible</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Nos services</p>
+            <h2>Des solutions complètes pour votre véhicule</h2>
+          </div>
+          <div class="services-grid">
+            <article class="card">
+              <h3>Car Wash Mobile</h3>
+              <p>Lavage pratique à domicile avec un résultat propre et professionnel.</p>
+            </article>
+            <article class="card">
+              <h3>Diagnostic professionnel</h3>
+              <p>Inspection détaillée de votre véhicule pour détecter rapidement les problèmes.</p>
+            </article>
+            <article class="card">
+              <h3>Freinage</h3>
+              <p>Changement d'huile de frein, vérification des rotors et remplacement des plaquettes.</p>
+            </article>
+            <article class="card">
+              <h3>Suspension</h3>
+              <p>Vérification des chocs et autres composants pour un trajet sûr.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reservation-section" id="reservation">
+        <div class="container reservation-grid">
+          <div>
+            <p class="eyebrow">Réservation</p>
+            <h2>Planifiez votre service dès aujourd'hui</h2>
+            <p>
+              Remplissez ce formulaire et nous vous répondrons rapidement pour confirmer votre horaire.
+            </p>
+          </div>
+
+          <form
+            id="bookingForm"
+            class="booking-form"
+            action="https://formsubmit.co/alixetienne89@gmail.com"
+            method="POST"
+          >
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_next" value="https://your-temp-domain.netlify.app/thank-you.html" />
+            <div id="formMessage" class="form-message" aria-live="polite"></div>
+            <label>
+              Nom complet
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              Téléphone
+              <input type="tel" name="phone" required />
+            </label>
+            <label>
+              Service souhaité
+              <select name="service">
+                <option>Car Wash Mobile</option>
+                <option>Diagnostic professionnel</option>
+                <option>Changement d'huile de frein</option>
+                <option>Vérification des rotors</option>
+                <option>Remplacement des plaquettes</option>
+                <option>Vérification des chocs</option>
+                <option>Autre</option>
+              </select>
+            </label>
+            <label>
+              Date et heure préférées
+              <select name="time">
+                <option value="Lundi - 09:00">Lundi - 09:00</option>
+                <option value="Lundi - 11:00">Lundi - 11:00</option>
+                <option value="Lundi - 14:00">Lundi - 14:00</option>
+                <option value="Mardi - 09:00">Mardi - 09:00</option>
+                <option value="Mardi - 11:00">Mardi - 11:00</option>
+                <option value="Mardi - 14:00">Mardi - 14:00</option>
+                <option value="Mercredi - 09:00">Mercredi - 09:00</option>
+                <option value="Mercredi - 11:00">Mercredi - 11:00</option>
+                <option value="Mercredi - 14:00">Mercredi - 14:00</option>
+                <option value="Jeudi - 09:00">Jeudi - 09:00</option>
+                <option value="Jeudi - 11:00">Jeudi - 11:00</option>
+                <option value="Jeudi - 14:00">Jeudi - 14:00</option>
+                <option value="Vendredi - 09:00">Vendredi - 09:00</option>
+                <option value="Vendredi - 11:00">Vendredi - 11:00</option>
+                <option value="Vendredi - 14:00">Vendredi - 14:00</option>
+                <option value="Samedi - 09:00">Samedi - 09:00</option>
+                <option value="Samedi - 11:00">Samedi - 11:00</option>
+                <option value="Samedi - 14:00">Samedi - 14:00</option>
+                <option value="Dimanche - 09:00">Dimanche - 09:00</option>
+                <option value="Dimanche - 11:00">Dimanche - 11:00</option>
+                <option value="Dimanche - 14:00">Dimanche - 14:00</option>
+              </select>
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="4" placeholder="Ajoutez des détails ici"></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary">Envoyer la demande</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div class="container footer-content">
+        <div>
+          <h3>KLERE AUTO MOBILE</h3>
+          <p>Service automobile mobile à domicile au Canada.</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p><a href="tel:+15069220363">+1 506 922-0363</a></p>
+          <p><a href="mailto:alixetienne89@gmail.com">alixetienne89@gmail.com</a></p>
+          <p>194 Cedar St, Moncton, NB E1C 7L5, Canada</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
